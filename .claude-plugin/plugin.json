@@ -1,6 +1,6 @@
 {
   "name": "yomite-review",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "読み手レビュー: 人に渡す文書（応募文・提案書・研修資料・申請書など）を、読み手の立場で読み直す。作り手の狙いと、読み手役の別エージェントが答えた印象を並べ、ずれを直す。Reader-perspective review for documents you hand to others (Japanese).",
   "author": {
     "name": "青柳 創平（SAコンサルタント）",
