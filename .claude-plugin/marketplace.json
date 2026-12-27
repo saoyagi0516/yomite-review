@@ -1,0 +1,15 @@
+{
+  "name": "saconsul",
+  "description": "SAコンサルタント（青柳 創平）が公開する、文書作成と研修資料づくりのための Claude 用プラグイン",
+  "owner": {
+    "name": "青柳 創平（SAコンサルタント）",
+    "url": "https://www.saconsul.jp"
+  },
+  "plugins": [
+    {
+      "name": "yomite-review",
+      "source": "./",
+      "description": "読み手レビュー: 人に渡す文書を、読み手の立場で読み直す。作り手の狙いと読み手の印象を並べ、ずれを直す。"
+    }
+  ]
+}
